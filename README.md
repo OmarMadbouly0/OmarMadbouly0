@@ -1,4 +1,4 @@
-<img src="assets/profile/header.svg" width="100%" alt="Omar Madbouly — Full-stack developer. Learning by building. Currently building GreenZ with Next.js, TypeScript, and PostgreSQL." />
+<img src="assets/profile/header.svg" width="100%" alt="Omar Madbouly — Full-stack developer. Learning by building. Currently building Cayeshly with Next.js, TypeScript, and PostgreSQL." />
 
 ### 👨‍💻 About me
 
@@ -17,7 +17,7 @@
 
 <h3><img src="assets/profile/title-building.svg" width="360" alt="03 / What I'm building" /></h3>
 
-[![GreenZ — From recyclables to rewards. A recycling pickup platform connecting customers, collectors, and administrators.](assets/profile/greenz-animated.svg)](https://github.com/OmarMadbouly0/greenz)
+[![Cayeshly — Digital wallet in EGP for deposit and withdrawal requests and transaction history.](assets/profile/cayeshly-animated.svg)](https://github.com/OmarMadbouly0/cayeshly)
 
 <h3><img src="assets/profile/title-stats.svg" width="360" alt="04 / GitHub activity" /></h3>
 
