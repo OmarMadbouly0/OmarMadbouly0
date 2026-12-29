@@ -32,7 +32,7 @@
 
 <a href="https://linkedin.com/in/omar-madbouly"><img src="assets/profile/linkedin.svg" width="180" alt="LinkedIn" /></a>
 <a href="mailto:omarsayed.cpp@gmail.com"><img src="assets/profile/email.svg" width="180" alt="Email Omar" /></a>
-<a href="https://x.com/OmarMadbouly0"><img src="assets/profile/x.svg" width="180" alt="X" /></a>
+<a href="https://x.com/OmarMdbouly"><img src="assets/profile/x.svg" width="180" alt="X" /></a>
 
 ---
 
